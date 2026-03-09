@@ -1,0 +1,9 @@
+{
+  "name": "salesforce-connector",
+  "version": "0.1.0",
+  "description": "Connect to Salesforce CRM — query records, manage data, and explore objects via the Salesforce REST API",
+  "author": {
+    "name": "Delta-v Capital"
+  },
+  "keywords": ["salesforce", "crm", "soql", "sales"]
+}
